@@ -4,10 +4,10 @@
 
 ## Business units
 
-- [bizdev](https://www.apactrade.com/#bu-bizdev): Business development. Connects European industrial excellence with high-performing APAC distribution networks, opens doors to vetted importers, OEMs and key B2B accounts, and builds, trains and manages regional sales channels.
+- [bizdev](https://www.apactrade.sg/#bu-bizdev): Business development. Connects European industrial excellence with high-performing APAC distribution networks, opens doors to vetted importers, OEMs and key B2B accounts, and builds, trains and manages regional sales channels.
 - [Chemdistry](https://www.chemdistry.com/): Distribution. Exclusive distributor of the TUNAP Group in Singapore.
 - [Cleanhale™](https://www.cleanhale.com/): Production. Hygiene Upgrade for Indoor Air Conditioners: Cooling Coil Treatment · Home Hygiene · Indoor Air Quality · Aircon maintenance. Clean air. Healthy living.
-- [Academy](https://www.apactrade.com/#bu-academy): Business unit 4. Coming soon.
+- [Academy](https://www.apactrade.sg/#bu-academy): Business unit 4. Coming soon.
 
 ## Markets we work in
 
@@ -25,7 +25,7 @@ Singapore, Bangkok, Kuala Lumpur, Seoul, Sydney, Tokyo, Hong Kong, Jakarta, Ho C
 
 - Address: 1 Raffles Place, #19-61 Tower 2, Singapore 048616
 - Email: info@apactrade.sg
-- Website: https://www.apactrade.com/
+- Website: https://www.apactrade.sg/
 
 ## Social
 
