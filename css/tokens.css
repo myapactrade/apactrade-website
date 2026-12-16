@@ -1,0 +1,84 @@
+/* =========================================================
+   APACTRADE design tokens: "Mono Sky" (v3)
+   One palette: black, white and light blue, orange as a small
+   accent. One headline style: Archivo 900, lowercase.
+   Layer 1 primitives · Layer 2 brand · Layer 3 semantic.
+   Restyle later by editing Layer 2 only.
+   (Previous: docs/tokens-meridian-v1.css, docs/tokens-harbour-night-v2.css)
+   ========================================================= */
+:root {
+  /* ---------- 1. Primitives ---------- */
+  /* one palette: black, white, light blue. Orange is a small accent only. */
+  --black-950: #0b0b0b;
+  --black-900: #111111;
+  --charcoal-900: #1a1a1a;
+  --charcoal-800: #2b2b2b;
+  --white-000: #ffffff;
+  --white-100: #f6f7f9;   /* light sections (was cream) */
+  --white-200: #e6e8ec;
+  --grey-300: #b8bec8;    /* muted text on black */
+  --grey-500: #8b8f97;
+  --grey-600: #5a5f68;    /* muted text on white */
+  --sky-100: #eaf3fb;
+  --sky-200: #d6e8f6;
+  --sky-300: #bcd7ef;
+  --sky-400: #a9cdec;
+  --sky-600: #6aa6d8;
+  --navy-900: #0d1433;    /* ink on light blue */
+  --navy-700: #1b2552;
+  --orange-500: #e2672a;  /* accent: hover, live dots, cursor label */
+
+  /* ---------- 2. Brand layer ---------- */
+  --brand-night:   var(--black-950);
+  --brand-deep:    var(--navy-900);
+  --brand-paper:   var(--white-100);
+  --brand-ink:     var(--black-900);
+  --brand-stone:   var(--charcoal-800);
+  --brand-sky:     var(--sky-300);
+  --brand-accent:  var(--orange-500);
+
+  --font-display: "Archivo", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --font-sans:  "Geist", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --font-mono:  "Geist", "Helvetica Neue", Arial, system-ui, sans-serif;   /* labels use Geist (uppercase + tracking); Geist Mono retired v31 */
+
+  /* ---------- 3. Semantic tokens ---------- */
+  --color-bg:      var(--brand-night);
+  --color-text:    var(--white-000);
+  --color-muted:   var(--grey-300);
+  --color-line:    rgba(255, 255, 255, .18);
+  --color-accent:  var(--brand-accent);
+  --color-focus:   var(--sky-600);
+  /* light sections */
+  --paper-bg:      var(--brand-paper);
+  --paper-text:    var(--brand-ink);
+  --paper-muted:   var(--grey-600);
+  --paper-line:    rgba(17, 17, 17, .14);
+
+  /* Headline style: one style everywhere, heavy lowercase */
+  --display-weight: 900;
+  --display-track:  -.05em;
+  --display-leading: .86;
+
+  /* Type scale */
+  --step-mega:  min(17.6vw, 21rem);            /* "APACTRADE" across the hero */
+  --step-giant: min(14.6vw, 15.5rem);
+  --step-xxl:   clamp(3rem, 7.5vw, 7rem);
+  --step-xl:    clamp(2.25rem, 4.6vw, 4.25rem);
+  --step-l:     clamp(1.4rem, 2.2vw, 2rem);
+  --step-m:     1.125rem;
+  --step-s:     1rem;
+  --step-xs:    .875rem;
+  --step-label: .75rem;
+  --track-tight: -.045em;
+  --track-label: .06em;
+
+  --gutter:   clamp(1rem, 2.4vw, 2rem);
+  --max:      100rem;
+  --header-h: 4rem;
+  --hair:     1px solid var(--color-line);
+
+  --ease-out: cubic-bezier(.2, .7, .1, 1);
+  --dur-fast: .25s;
+  --dur:      .7s;
+  --dur-slow: 1.2s;
+}
