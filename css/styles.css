@@ -1410,3 +1410,7 @@ body.legal-page .site-footer__grid { border-top: 1px solid rgba(255,238,200,.18)
 .site-footer__legal .site-footer__units-wrap, .site-footer__legal .site-footer__units-label, .site-footer__legal .site-footer__units,
 .site-footer__legal .site-footer__units a, .site-footer__legal .site-footer__left > span, .site-footer__legal .site-footer__right > span,
 .site-footer__legal .site-footer__right a { font-size: inherit !important; }
+/* v83: team portraits are cut-out stills (transparent WebP) that melt into the section background: no box, soft glow behind each head, no grey filter */
+.crew .crew__pic, .crew .crew__item--lead .crew__pic { background: radial-gradient(ellipse 70% 55% at 50% 32%, rgba(255, 214, 170, .10), rgba(255, 214, 170, 0) 70%), transparent !important; overflow: visible; }
+.crew .crew__pic img { object-fit: cover; object-position: 50% 0; filter: none !important; transform-origin: 50% 100%; }
+.crew .crew__item:hover .crew__pic img { transform: scale(1.03); filter: none !important; }
